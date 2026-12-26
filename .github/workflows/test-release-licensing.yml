@@ -1,0 +1,22 @@
+name: Test Release Licensing
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  licensing:
+    uses: High-Risk-Org-Space/.github/.github/workflows/release-licensing.yml@dev
+    with:
+      workflow_repo_ref: dev
+      commit_mode: none
+      release_tag: ""
+      comment_pr: false
+      upload_artifact: true
+      write_summary: true
+      include_changelog: true
+      scan_dependencies: true
+      scan_spdx_headers: true
+      fail_on: none
