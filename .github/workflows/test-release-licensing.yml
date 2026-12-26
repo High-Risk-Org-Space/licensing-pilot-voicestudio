@@ -19,4 +19,5 @@ jobs:
       include_changelog: true
       scan_dependencies: true
       scan_spdx_headers: true
+      resolve_registry_licenses: true
       fail_on: none
